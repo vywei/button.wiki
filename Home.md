@@ -11,7 +11,7 @@ TODO
 
 ## State Diagrams
 TODO: Another one
-![](https://drive.google.com/file/d/1xipVJIgCSPTeYsPJGQk1_qBvEGnbPhNL/view?usp=sharing)
+![](https://image.ibb.co/gbc1DR/Button_SD2.png)
 
 ## Deployment/Component Diagram
 TODO
