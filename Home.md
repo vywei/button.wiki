@@ -19,3 +19,6 @@ TODO: Another one
 
 ## Deployment/Component Diagram
 TODO
+
+##Proposed Architectural Design
+![](http://image.ibb.co/b0drV6/export_1.jpg)
