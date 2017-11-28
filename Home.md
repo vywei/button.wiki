@@ -18,7 +18,7 @@ TODO: Another one
 ![](https://image.ibb.co/gbc1DR/Button_SD2.png)
 
 ## Deployment/Component Diagram
-TODO
+![](http://image.ibb.co/iiCkq6/24169475_2020555011287828_274803523_o.png)
 
 ## Proposed Architectural Design
 ![](http://image.ibb.co/b0drV6/export_1.jpg)
