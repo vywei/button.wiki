@@ -4,7 +4,7 @@ Welcome to the button wiki!
 TODO
 
 ## Class Diagram
-![Button Upgrade Class Diagram](http://ibb.co/ccditR)
+![](http://ibb.co/ccditR)
 
 ## Activity Diagrams
 TODO: Another one
