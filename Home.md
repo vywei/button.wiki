@@ -26,7 +26,9 @@ We address each in the following ways:
 
 
 ## State Diagrams
-TODO: Another one
+### Bug Report State Diagram
+![](https://image.ibb.co/d4dQ9b/statediagram2.png)
+### Button State Diagram
 ![](https://image.ibb.co/gbc1DR/Button_SD2.png)
 
 ## Deployment/Component Diagram
