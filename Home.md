@@ -13,7 +13,7 @@ We address each in the following ways:
 2. We use cryptographic libraries to securely generate keys and sign and verify user data.
 3. We developed our game specifically to run as a web-based app.
 4. We use an asynchronous update with our server so that many users can interact with the game at once without overloading our server or causing backlog.
-5. We rely heavily on GUI interface, using symbols instead of text or audible or visual cues an animations to entertain or inform the user.
+5. We rely heavily on GUI interface, using symbols instead of text or audible or visual cues and animations to entertain or inform the user.
 
 ## Class Diagram
 ![](https://image.ibb.co/d9DGDR/Button_Class_Diagram.png)
