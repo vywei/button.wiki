@@ -1,4 +1,4 @@
-Welcome to the button wiki!
+Welcome to the Button wiki!
 
 ## How We Address NFRs
 The given NFRs our team is highlighting is as follows:
